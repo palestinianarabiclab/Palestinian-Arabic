@@ -35,7 +35,7 @@ export const practiceChallengeOverrides = {
             t("family_xt4", "arToEn", "We eat with my uncle's family on Friday.", "بِنَاكُل مَع عِيلَة عَمِّي يَوم الجُمْعَة."),
             t("family_xt5", "enToAr", "This is my sister, and this is her son.", "هَادِي أُخْتِي، وَهَادَا اِبْنْهَا."),
             t("family_xt6", "arToEn", "My grandparents live near our house.", "سِيدِي وَسِتِّي سَاكْنِين قَرِيب مِن بِيتْنَا."),
-            t("family_xt7", "enToAr", "I do not have brothers, but I have one sister.", "مَا عِنْدِيش إِخْوَان، بَس عِنْدِي أُخْت وَحْدَة."),
+            t("family_xt7", "enToAr", "I do not have brothers, but I have one sister.", "مَا عِنْدِيش إِخْوَة، بَس عِنْدِي أُخْت وَحْدَة."),
         ],
     },
     "Beginner-DailyRoutine-L1": {
@@ -47,12 +47,12 @@ export const practiceChallengeOverrides = {
         ],
         translation: [
             t("daily_xt1", "enToAr", "What time do you wake up and leave the house? (to a woman)", "أَيّ سَاعَة بِتِصْحِي وَبِتِطْلَعِي مِن البِيت؟"),
-            t("daily_xt2", "arToEn", "He returns home late and does not eat dinner.", "هُوَّ بِيرْجَع عَالبِيت مْتَأَخِّر وَمَا بِيَاكُل عَشَا."),
+            t("daily_xt2", "arToEn", "He returns home late and does not eat dinner.", "هُوَّ بِيرْجَع عَالبِيت مْتَأَخِّر وَمَا بيتعشى."),
             t("daily_xt3", "enToAr", "We do not work on Friday; we visit our family.", "إِحْنَا مَا بِنِشْتِغِل يَوم الجُمْعَة؛ بِنْزُور أَهْلْنَا."),
             t("daily_xt4", "arToEn", "After they finish work, they drink coffee together.", "بَعْد مَا يْخَلِّصُوا شُغُل، بِيشْرَبُوا قَهْوَة مَع بَعْض."),
             t("daily_xt5", "enToAr", "She wakes up early and goes to university.", "هِيَّ بِتِصْحَى بَدْرِي وَبِتْرُوح عَالجَامْعَة."),
             t("daily_xt6", "arToEn", "What do you do after work? (to a man)", "شُو بِتِعْمَل بَعْد الشُّغُل؟"),
-            t("daily_xt7", "enToAr", "They return home at six and eat dinner together.", "هُمَّ بِيرْجَعُوا عَالبِيت السَّاعَة سِتَّة وَبِيَاكُلُوا عَشَا مَع بَعْض."),
+            t("daily_xt7", "enToAr", "They return home at six and eat dinner together.", "هُمَّ بِيرْجَعُوا عَالبِيت السَّاعَة سِتَّة وَبيتعشوا مَع بَعْض."),
         ],
     },
     "Beginner-Transportation-L1": {
@@ -98,7 +98,7 @@ export const practiceChallengeOverrides = {
         ],
         translation: [
             t("weather_xt1", "enToAr", "How is the weather today compared with yesterday?", "كِيف الجَوّ اليَوم مُقَارَنَة بِاِمْبَارِح؟"),
-            t("weather_xt2", "arToEn", "It is cloudy and windy, but it is not cold.", "الدُّنْيَا غَايْمَة وَفِي هَوَا، بَس مِش بَرْد."),
+            t("weather_xt2", "arToEn", "It is cloudy and windy, but it is not cold.", "الدُّنْيَا مغيمة وَفِي هَوَا، بَس مِش بَرْد."),
             t("weather_xt3", "enToAr", "If it rains tomorrow, we will stay at home.", "إِذَا شَتَّت بُكْرَا، رَاح نْضَلّ فِي البِيت."),
             t("weather_xt4", "arToEn", "She took a jacket because the evening was cold.", "هِيَّ أَخَدَت جَاكِيت عَشَان المَسَا كَان بَارِد."),
             t("weather_xt5", "enToAr", "Take water with you because the weather is very hot. (to a woman)", "خُدِي مَيّ مَعِك عَشَان الجَوّ حَارّ كْتِير."),
@@ -120,7 +120,7 @@ export const practiceChallengeOverrides = {
             t("shop_xt4", "arToEn", "She bought a gift for her sister and paid cash.", "هِيَّ اِشْتَرَت هَدِيَّة لِأُخْتْهَا وَدَفَعَت كَاش."),
             t("shop_xt5", "enToAr", "We want half a kilo of tomatoes and one kilo of cucumbers.", "بَدّْنَا نُصّ كِيلُو بَنْدُورَة وَكِيلُو خِيَار."),
             t("shop_xt6", "arToEn", "The size did not fit, so they exchanged it.", "المَقَاس مَا زَبَط، عَشَان هِيك هُمَّ بَدَّلُوه."),
-            t("shop_xt7", "enToAr", "Can I pay by card, or do you only accept cash?", "بَقْدَر أَدْفَع بِالكَارْت، وَلَا عِنْدْكُم بَس كَاش؟"),
+            t("shop_xt7", "enToAr", "Can I pay by card, or do you only accept cash?", "بَقْدَر أَدْفَع بِالفيزا، وَلَا عِنْدْكُم بَس كَاش؟"),
         ],
     },
     "PreInt-HealthEmergencies-L1": {
@@ -154,7 +154,7 @@ export const practiceChallengeOverrides = {
             t("apt_xt4", "arToEn", "The worker came yesterday, but he did not fix the door.", "العَامِل إِجَا اِمْبَارِح، بَس مَا صَلَّح البَاب."),
             t("apt_xt5", "enToAr", "When can you send someone to check the electricity?", "إِمْتَى بِتِقْدَر تِبْعَت حَدَا يْشُوف الكَهْرَبَا؟"),
             t("apt_xt6", "arToEn", "If the problem is not fixed today, we will call again.", "إِذَا المُشْكِلَة مَا اِنْحَلَّت اليَوم، رَاح نِتَّصِل كَمَان مَرَّة."),
-            t("apt_xt7", "enToAr", "The apartment is comfortable, but the rent is too expensive.", "الشَّقَّة مُرِيحَة، بَس الإِيجَار غَالِي زِيَادَة."),
+            t("apt_xt7", "enToAr", "The apartment is comfortable, but the rent is too expensive.", "الشَّقَّة مُرِيحَة، بَس الإِيجَار غَالِي كتير."),
         ],
     },
     "Intermediate-Opinions-L1": {
@@ -186,7 +186,7 @@ export const practiceChallengeOverrides = {
             t("complaint_xt2", "arToEn", "They promised to fix the problem, but no one came.", "هُمَّ وَعَدُوا يْصَلِّحُوا المُشْكِلَة، بَس مَا حَدَا إِجَا."),
             t("complaint_xt3", "enToAr", "Could you please check what happened and call me back?", "مُمْكِن لَوْ سَمَحْت تْشُوف شُو صَار وَتِرْجَع تِتَّصِل فِيَّ؟"),
             t("complaint_xt4", "arToEn", "The service was not what we agreed on, so I want a solution.", "الخِدْمَة مَا كَانَت زَيّ مَا اِتَّفَقْنَا، عَشَان هِيك بَدِّي حَلّ."),
-            t("complaint_xt5", "enToAr", "If the item cannot be replaced, I would like my money back.", "إِذَا مَا بِتِقْدَرُوا تَبَدِّلُوا الغَرَض، بَدِّي مَصَارِيَّاتِي تِرْجَع."),
+            t("complaint_xt5", "enToAr", "If the item cannot be replaced, I would like my money back.", "إِذَا مَا بِتِقْدَرُوا تَبَدِّلُوا الغَرَض، بَدِّي المصاري تِرْجَع."),
             t("complaint_xt6", "arToEn", "She explained the problem calmly, but the employee did not listen.", "هِيَّ شَرَحَت المُشْكِلَة بِهُدُوء، بَس المَوَظَّف مَا سْمِعْهَا."),
             t("complaint_xt7", "enToAr", "This is the second time the same problem has happened.", "هَادِي تَانِي مَرَّة بْتِصِير نَفْس المُشْكِلَة."),
         ],
@@ -217,8 +217,8 @@ export const practiceChallengeOverrides = {
         ],
         translation: [
             t("hobby_xt1", "enToAr", "How long have you been learning to play the guitar?", "صَارْلَك قَدِّيش بِتْتَعَلَّم تِعْزَف غِيتَار؟"),
-            t("hobby_xt2", "arToEn", "She exercises twice a week because it improves her mood.", "هِيَّ بِتْمَارِس الرِّيَاضَة مَرَّتِين فِي الأُسْبُوع عَشَان بِتْحَسِّن نَفْسِيَّتْهَا."),
-            t("hobby_xt3", "enToAr", "I used to play football, but now I prefer swimming.", "كُنْت أَلْعَب كُرَة قَدِيم، بَس هَلْقِيت بِفَضِّل السِّبَاحَة."),
+            t("hobby_xt2", "arToEn", "She exercises twice a week because it improves her mood.", "هِيَّ بتلعب رياضة مَرَّتِين فِي الأُسْبُوع عَشَان بِتْحَسِّن نَفْسِيَّتْهَا."),
+            t("hobby_xt3", "enToAr", "I used to play football, but now I prefer swimming.", "كُنْت أَلْعَب كورة، بَس هَلْقِيت بِفَضِّل السِّبَاحَة."),
             t("hobby_xt4", "arToEn", "They joined a photography group and met new people.", "هُمَّ اِنْضَمُّوا لِمَجْمُوعَة تَصْوِير وَتْعَرَّفُوا عَلَى نَاس جْدَاد."),
             t("hobby_xt5", "enToAr", "If I have free time this weekend, I will finish the book.", "إِذَا عِنْدِي وَقْت فَاضِي نِهَايَة الأُسْبُوع، رَاح أَخَلِّص الكِتَاب."),
             t("hobby_xt6", "arToEn", "What hobby would you like to try, and why?", "أَيّ هِوَايَة بْتِحِبّ تْجَرِّب، وَلِيش؟"),
